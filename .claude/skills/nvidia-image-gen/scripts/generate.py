@@ -12,7 +12,7 @@ import json
 from pathlib import Path
 
 # API Configuration
-NVIDIA_API_KEY = os.environ.get("NVIDIA_API_KEY", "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")
+NVIDIA_API_KEY = os.environ.get("NVIDIA_API_KEY", "YOUR_NVIDIA_API_KEY")
 
 # Model endpoints
 MODELS = {
